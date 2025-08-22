@@ -1,3 +1,4 @@
+import { Button } from "@repo/shadcn";
 import { type JSX } from "react";
 
 export function Card({
@@ -22,6 +23,9 @@ export function Card({
         {title} <span>-&gt;</span>
       </h2>
       <p>{children}</p>
+      <Button variant={"outline"} size={"sm"}>
+        카드 버튼임
+      </Button>
     </a>
   );
 }
