@@ -1,2 +1,2 @@
-export { Button } from "./button";
-export { Card } from "./card";
+export { Button } from "@repo/shadcn";
+// export { Button } from "@repo/shadcn/components/ui/button";
